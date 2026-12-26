@@ -1,346 +1,63 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58A6FF&height=210&section=header&text=Ujjwal%20Verma&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=36" width="100%" alt="Ujjwal Verma"/>
-<a href="https://www.devujjwal.tech/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=45&lines=Full-Stack+AI+Developer;Codeforces+Specialist+%C2%B7+peak+1421;6%2B+live+apps%2C+built+solo;I+ship+first%2C+then+I+polish;Scroll+down+and+pick+your+path+%F0%9F%91%87" alt="Typing intro"/>
-</a>
+# <img align="right" width="104" src="https://komarev.com/ghpvc/?username=ujjwalv01&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views"> Ujjwal Verma
 
-<br/>
+<a href="./assets/rotation.md" title="How the ASCII dumbbell turns"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still.svg"><img align="right" src="./assets/dumbbell.svg" width="35%" alt="Rotating ASCII dumbbell. Click for the maths and generator."></picture></a>
 
-<a href="https://www.devujjwal.tech/"><img src="https://img.shields.io/badge/Portfolio-devujjwal.tech-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/ujjwal-verma-cse"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="https://x.com/Ujjwal_v01"><img src="https://img.shields.io/badge/X-@Ujjwal__v01-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="mailto:ujjwalverma010305@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+**After Hours in the Loop** · CSE at PSIT ’28
 
-<br/><br/>
+<!-- scene:start -->
+<p><img src="./assets/view-auto-on.svg" height="28" alt="Auto (selected)"> <a href="./assets/light.md" title="Show the light artwork"><img src="./assets/view-light.svg" height="28" alt="Light"></a> <a href="./assets/dark.md" title="Show the dark artwork"><img src="./assets/view-dark.svg" height="28" alt="Dark"></a></p>
+<!-- scene:end -->
 
-<b>
-<a href="#pick-your-path">Pick your path</a> ·
-<a href="#featured-builds">Builds</a> ·
-<a href="#competitive-programming">CP</a> ·
-<a href="#stack">Stack</a> ·
-<a href="#github-activity">Activity</a> ·
-<a href="#your-move">Your move</a>
-</b>
+I write C and JavaScript for stdlib ([110+ merged PRs](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged)). I built IntervYou to practice interviews out loud and RepWise to plan my workouts.
 
-</div>
+<p><a href="https://devujjwal.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio.svg"><img src="./assets/portfolio-light.svg" height="32" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/ujjwal-verma-cse/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin.svg"><img src="./assets/linkedin-light.svg" height="32" alt="LinkedIn"></picture></a> <a href="https://x.com/Ujjwal_v01"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/x.svg"><img src="./assets/x-light.svg" height="32" alt="X"></picture></a> <a href="mailto:ujjwalverma010305@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email.svg"><img src="./assets/email-light.svg" height="32" alt="Email"></picture></a></p>
 
-<br/>
+<p><a href="./assets/rotation.md">How stdlib spins the ASCII dumbbell →</a><br clear="both"></p>
 
-## Pick your path
-
-> Everyone lands here for a different reason. Click the one that's you.
+<a href="https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged" title="View my merged PRs in stdlib-js"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/monitor-night.webp"><img src="./assets/monitor-day.webp" width="40%" alt="My merged PRs in stdlib-js. Monitor with matrix rows 2 7 5, 9 4 1 and 6 8 3"></picture></a><a href="https://intervyou-ai.vercel.app/" title="Try a voice interview with IntervYou"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mic-night.webp"><img src="./assets/mic-day.webp" width="26%" alt="Microphone at my desk"></picture></a><a href="https://trainwithrepwise.vercel.app/" title="Plan a workout in RepWise"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gym-night.webp"><img src="./assets/gym-day.webp" width="34%" alt="Dumbbell by the window overlooking the river"></picture></a><br><a href="https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/monitor-label.svg"><img src="./assets/monitor-label-light.svg" width="40%" alt="View my merged PRs in stdlib-js"></picture></a><a href="https://intervyou-ai.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mic-label.svg"><img src="./assets/mic-label-light.svg" width="26%" alt="Try a voice interview with IntervYou"></picture></a><a href="https://trainwithrepwise.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gym-label.svg"><img src="./assets/gym-label-light.svg" width="34%" alt="Plan a workout in RepWise"></picture></a>
 
 <details>
-<summary><b>💼 &nbsp;I'm hiring / recruiting</b></summary>
-<br/>
-
-| | |
-|:--|:--|
-| 🎓 **Education** | CS undergrad @PSIT Kanpur · Class of 2028 |
-| 🧑‍💻 **Experience** | Full Stack Developer Intern @MediaTree Excellence Group (May – Jul 2026) |
-| 🧑‍💻 **Open Source** | Contributor & Reviewer <a href="https://github.com/stdlib-js/stdlib">@stdlib</a> (Jun 2026 - Present) |
-| 🚀 **Proof of work** | 6+ live full-stack apps - solo-built, deployed and maintained |
-| 🧠 **Problem solving** | Codeforces Specialist (peak 1421) · CodeChef 2⭐ (max 1505) · 300+ DSA problems |
-
-**If you only have 2 minutes, open these three:**
-[LinkMedicalSpaces](https://lmsdeply.vercel.app) → [RepWise](https://trainwithrepwise.vercel.app) → [Intervu](https://intervyou-ai.vercel.app/)
-
-<a href="https://www.devujjwal.tech/"><img src="https://img.shields.io/badge/See%20all%20projects-58A6FF?style=flat-square" alt="All projects"/></a>
-<a href="mailto:ujjwalverma010305@gmail.com?subject=Opportunity%20for%20Ujjwal"><img src="https://img.shields.io/badge/Email%20me%20directly-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</details>
-
-<details>
-<summary><b>🛠️ &nbsp;I'm a developer / want to collaborate</b></summary>
-<br/>
-
-- **Daily drivers:** Next.js · TypeScript · React · Node.js · PostgreSQL · Prisma
-- **What I add on top:** LLM features that actually ship — Groq and Claude API wired into real products, not demos
-- **Open source:** I send PRs regularly → [see my merged PRs live](https://github.com/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged)
-- **Good fit for:** AI-powered SaaS ideas, hackathon teams, open-source repos that need a full-stack hand
-
-<a href="https://github.com/ujjwalv01/ujjwalv01/issues/new?title=%F0%9F%A4%9D%20Let%27s%20build%20something&body=**What%20I%27m%20building%3A**%0A%0A**Where%20you%20could%20help%3A**%0A%0A**How%20to%20reach%20me%3A**%0A"><img src="https://img.shields.io/badge/Pitch%20me%20an%20idea-238636?style=flat-square&logo=github&logoColor=white" alt="Pitch an idea"/></a>
-<a href="https://x.com/Ujjwal_v01"><img src="https://img.shields.io/badge/DM%20on%20X-000000?style=flat-square&logo=x&logoColor=white" alt="DM on X"/></a>
-
-</details>
-
-<details>
-<summary><b>⚔️ &nbsp;I'm a competitive programmer</b></summary>
-<br/>
-
-| Platform | Handle | Standing |
-|:--|:--|:--|
-| Codeforces | [ujjwxl.exe](https://codeforces.com/profile/ujjwxl.exe) | **Specialist** · peak 1421 · 300+ solved |
-| CodeChef | [ujjwal_exe](https://www.codechef.com/users/ujjwal_exe) | **2⭐** · max 1505 |
-| GeeksforGeeks | [ujjwxl](https://www.geeksforgeeks.org/profile/ujjwxl?tab=activity) | 300+ problems |
-
-Language: **C++** · Currently grinding: **NeetCode 150 + Striver's A2Z** · Next target: **Expert**
-
-Think you have a problem I can't solve? → jump to [Your move](#your-move).
-
-</details>
-
-<br/>
-
-## Featured Builds
-
-> Click any card's **"What's inside"** to expand it.
+<summary><strong>Tech stack</strong> · Languages, libraries and tools</summary>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔍 RivalScan AI
-AI competitor-intel SaaS · **95+ Lighthouse**
-
-<a href="https://tryrivalscan.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
-
-<details>
-<summary>What's inside</summary>
-<br/>
-
-Point it at a competitor, get a structured intel report back. Firecrawl handles the scraping, Groq and Claude handle the analysis.
-
-`Next.js` `Groq` `Firecrawl` `Claude API`
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏋️ RepWise
-Real-time rep and form tracking from your webcam
-
-<a href="https://trainwithrepwise.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
-
-<details>
-<summary>What's inside</summary>
-<br/>
-
-MediaPipe pose detection counts reps and checks form in the browser, Three.js drives the visuals, Prisma + PostgreSQL keep the workout history.
-
-`Three.js` `MediaPipe` `Prisma` `PostgreSQL`
-
-</details>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎙️ IntervYou
-AI voice mock-interview platform
-
-<a href="https://intervyou-ai.vercel.app/"><img src="https://img.shields.io/badge/Live%20demo-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
-
-<details>
-<summary>What's inside</summary>
-<br/>
-
-Talk to an AI interviewer out loud. Vapi runs the voice layer, Groq generates questions and feedback, Express + PostgreSQL backend with JWT auth.
-
-`Next.js` `Express` `PostgreSQL` `Vapi` `Groq`
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ Promptify
-Rough idea in → structured prompt out, instantly
-
-<a href="https://trypromptify.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
-
-<details>
-<summary>What's inside</summary>
-<br/>
-
-Turns a one-line idea into a clean, reusable prompt. Groq keeps the response fast enough to feel instant.
-
-`Next.js` `Groq`
-
-</details>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏥 LinkMedicalSpaces
-Full-stack rebuild for a medical space client
-
-<a href="https://lmsdeply.vercel.app/"><img src="https://img.shields.io/badge/Live%20demo-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
-
-<details>
-<summary>What's inside</summary>
-<br/>
-
-Client work, not a side project: Stripe payments, Cloudinary media handling, PostgreSQL data layer.
-
-`Next.js` `PostgreSQL` `Stripe` `Cloudinary`
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Everything else
-All projects, one place
-
-<a href="https://www.devujjwal.tech/"><img src="https://img.shields.io/badge/Open%20portfolio-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-
-<details>
-<summary>What's inside</summary>
-<br/>
-
-Every build with live links, stack breakdowns and the story behind each one.
-
-</details>
-
-</td>
-</tr>
+<tr><td><strong>Languages</strong></td><td><img src="./assets/stack/cplusplus.svg" width="62" height="62" title="C++" alt="C++"> <img src="./assets/stack/c.svg" width="62" height="62" title="C" alt="C"> <img src="./assets/stack/python.svg" width="62" height="62" title="Python" alt="Python"> <img src="./assets/stack/go.svg" width="62" height="62" title="Go" alt="Go"> <img src="./assets/stack/javascript.svg" width="62" height="62" title="JavaScript" alt="JavaScript"> <img src="./assets/stack/typescript.svg" width="62" height="62" title="TypeScript" alt="TypeScript"> <img src="./assets/stack/java.svg" width="62" height="62" title="Java" alt="Java"> <img src="./assets/stack/sql.svg" width="62" height="62" title="SQL" alt="SQL"> <img src="./assets/stack/bash.svg" width="62" height="62" title="Bash" alt="Bash"></td></tr>
+<tr><td><strong>Frontend</strong></td><td><img src="./assets/stack/html5.svg" width="62" height="62" title="HTML5" alt="HTML5"> <img src="./assets/stack/css3.svg" width="62" height="62" title="CSS3" alt="CSS3"> <img src="./assets/stack/react.svg" width="62" height="62" title="React.js" alt="React.js"> <img src="./assets/stack/nextjs.svg" width="62" height="62" title="Next.js" alt="Next.js"> <img src="./assets/stack/tailwindcss.svg" width="62" height="62" title="Tailwind CSS" alt="Tailwind CSS"> <img src="./assets/stack/redux.svg" width="62" height="62" title="Redux" alt="Redux"> <img src="./assets/stack/vitejs.svg" width="62" height="62" title="Vite" alt="Vite"> <img src="./assets/stack/zustand.svg" width="62" height="62" title="Zustand" alt="Zustand"> <img src="./assets/stack/framermotion.svg" width="62" height="62" title="Framer Motion" alt="Framer Motion"></td></tr>
+<tr><td><strong>Backend</strong></td><td><img src="./assets/stack/nodejs.svg" width="62" height="62" title="Node.js" alt="Node.js"> <img src="./assets/stack/express.svg" width="62" height="62" title="Express.js" alt="Express.js"> <img src="./assets/stack/grpc.svg" width="62" height="62" title="gRPC" alt="gRPC"> <img src="./assets/stack/rest.svg" width="62" height="62" title="REST APIs" alt="REST APIs"> <img src="./assets/stack/webrtc.svg" width="62" height="62" title="WebRTC" alt="WebRTC"> <img src="./assets/stack/jwt.svg" width="62" height="62" title="JSON Web Tokens" alt="JSON Web Tokens"> <img src="./assets/stack/oauth.svg" width="62" height="62" title="OAuth 2.0" alt="OAuth 2.0"></td></tr>
+<tr><td><strong>Databases</strong></td><td><img src="./assets/stack/postgresql.svg" width="62" height="62" title="PostgreSQL" alt="PostgreSQL"> <img src="./assets/stack/mongodb.svg" width="62" height="62" title="MongoDB" alt="MongoDB"> <img src="./assets/stack/mysql.svg" width="62" height="62" title="MySQL" alt="MySQL"> <img src="./assets/stack/prisma.svg" width="62" height="62" title="Prisma" alt="Prisma"> <img src="./assets/stack/supabase.svg" width="62" height="62" title="Supabase" alt="Supabase"> <img src="./assets/stack/neon.svg" width="62" height="62" title="Neon" alt="Neon"></td></tr>
+<tr><td><strong>Data &amp; AI</strong></td><td><img src="./assets/stack/numpy.svg" width="62" height="62" title="NumPy" alt="NumPy"> <img src="./assets/stack/pandas.svg" width="62" height="62" title="pandas" alt="pandas"> <img src="./assets/stack/matplotlib.svg" width="62" height="62" title="Matplotlib" alt="Matplotlib"> <img src="./assets/stack/claude.svg" width="62" height="62" title="Claude API" alt="Claude API"> <img src="./assets/stack/groq.svg" width="62" height="62" title="Groq API" alt="Groq API"> <img src="./assets/stack/vapi-icon.svg" width="62" height="62" title="Vapi" alt="Vapi"> <img src="./assets/stack/firecrawl-icon.svg" width="62" height="62" title="Firecrawl" alt="Firecrawl"></td></tr>
+<tr><td><strong>Services</strong></td><td><img src="./assets/stack/stripe.svg" width="62" height="62" title="Stripe" alt="Stripe"> <img src="./assets/stack/razorpay.svg" width="62" height="62" title="Razorpay" alt="Razorpay"> <img src="./assets/stack/cloudinary-icon.svg" width="62" height="62" title="Cloudinary" alt="Cloudinary"></td></tr>
+<tr><td><strong>Tooling</strong></td><td><img src="./assets/stack/git.svg" width="62" height="62" title="Git" alt="Git"> <img src="./assets/stack/github.svg" width="62" height="62" title="GitHub" alt="GitHub"> <img src="./assets/stack/githubactions.svg" width="62" height="62" title="GitHub Actions · CI/CD" alt="GitHub Actions · CI/CD"> <img src="./assets/stack/docker.svg" width="62" height="62" title="Docker" alt="Docker"> <img src="./assets/stack/linux.svg" width="62" height="62" title="Linux" alt="Linux"> <img src="./assets/stack/jest.svg" width="62" height="62" title="Jest" alt="Jest"> <img src="./assets/stack/vitest.svg" width="62" height="62" title="Vitest" alt="Vitest"></td></tr>
+<tr><td><strong>Cloud</strong></td><td><img src="./assets/stack/amazonwebservices.svg" width="62" height="62" title="Amazon Web Services" alt="Amazon Web Services"> <img src="./assets/stack/googlecloud.svg" width="62" height="62" title="Google Cloud" alt="Google Cloud"> <img src="./assets/stack/vercel.svg" width="62" height="62" title="Vercel" alt="Vercel"> <img src="./assets/stack/netlify.svg" width="62" height="62" title="Netlify" alt="Netlify"> <img src="./assets/stack/render.svg" width="62" height="62" title="Render" alt="Render"> <img src="./assets/stack/heroku.svg" width="62" height="62" title="Heroku" alt="Heroku"></td></tr>
+<tr><td><strong>Core CS</strong></td><td><img src="./assets/stack/dsa.svg" width="62" height="62" title="Data structures and algorithms" alt="Data structures and algorithms"> <img src="./assets/stack/oop.svg" width="62" height="62" title="Object-oriented programming" alt="Object-oriented programming"> <img src="./assets/stack/system.svg" width="62" height="62" title="System design" alt="System design"></td></tr>
+<tr><td><strong>Learning</strong></td><td><img src="./assets/stack/kubernetes.svg" width="62" height="62" title="Kubernetes" alt="Kubernetes"> <img src="./assets/stack/terraform.svg" width="62" height="62" title="Terraform" alt="Terraform"></td></tr>
 </table>
 
-<br/>
+</details>
 
-## Competitive Programming
+### Which set of reps is steadier?
 
-<div align="center">
+Read the top and bottom rows on the monitor as two workouts, each with three sets. Which has less variance?
 
-| 🥋 [Codeforces](https://codeforces.com/profile/ujjwxl.exe) | 🧑🏻‍🍳 [CodeChef](https://www.codechef.com/users/ujjwal_exe) | 🧩 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/ujjwxl?tab=activity) |
-|:---:|:---:|:---:|
-| **Specialist** | **2⭐ Rated** | **300+ solved** |
-| Peak 1450 | Max 1556 | NeetCode 150 · Striver A2Z |
+**A** &nbsp; `2 · 7 · 5` &nbsp;&nbsp;&nbsp; **B** &nbsp; `6 · 8 · 3`
 
-<br/>
+<details>
+<summary><strong>Check your answer</strong></summary>
 
-<a href="https://codeforces.com/profile/ujjwxl.exe">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=ujjwxl.exe&theme=tokyonight" alt="Live Codeforces stats"/>
-</a>
+**It’s a tie.** Sort the rows and you get `2, 5, 7` and `3, 6, 8`. Every value went up by one. The average changed, but the spread stayed the same.
 
-<sub>↑ live from Codeforces — updates after every contest</sub>
+I [added variance along selected axes to stdlib](https://github.com/stdlib-js/stdlib/pull/17462) so you can get the variance of every row in one call.
 
-</div>
+</details>
 
-<br/>
+### Projects
 
-## 🧰 Tech Stack
+**[IntervYou](https://intervyou-ai.vercel.app/)** · Practice out loud and get a follow-up based on your answer. [Retry logic](https://github.com/ujjwalv01/IntervYou/blob/ccc2b65be96497875f08b4e0246cb895159567ce/server/routes/sessions.js#L110-L159)  
+`Next.js` `WebRTC` `Express` `PostgreSQL`
 
-<div align="center">
+**[RepWise](https://trainwithrepwise.vercel.app/)** · Plan a workout or log “rajma chawal and curd” in one line. [Source](https://github.com/ujjwalv01/repwise)  
+`TypeScript` `Prisma` `Groq` `PostgreSQL`
 
-<table>
-  <tr>
-    <td align="center"><b>Languages</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=ts,js,cpp,c,py,java" alt="Languages"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frontend</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs,html,css" alt="Frontend"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django" alt="Backend"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Databases & ORM</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,mysql,firebase" alt="Databases"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Cloud & Tools</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=git,vercel,aws,gcp,netlify" alt="Cloud and tools"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>ML & CV</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=pytorch,opencv" alt="ML and CV"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>AI & Integrations</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API"/>
-      <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"/>
-      <img src="https://img.shields.io/badge/Vapi-5DFECA?style=for-the-badge" alt="Vapi"/>
-      <img src="https://img.shields.io/badge/Firecrawl-FF6B35?style=for-the-badge" alt="Firecrawl"/>
-      <br/>
-      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge" alt="MediaPipe"/>
-      <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"/>
-      <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Libraries</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-      <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🌱 Learning</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=go,docker,kubernetes,terraform" alt="Currently learning"/></td>
-  </tr>
-</table>
+**[stdlib](https://github.com/stdlib-js/stdlib/pull/14177)** · My C routine skips `NaN` when computing the mean. [Poisson accuracy tests](https://github.com/stdlib-js/stdlib/pull/15468)  
+`C` `JavaScript`
 
-</div>
-
-## GitHub Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ujjwalv01&theme=tokyonight&hide_border=true"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ujjwalv01&theme=default&hide_border=true"/>
-  <img src="https://streak-stats.demolab.com?user=ujjwalv01&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</picture>
-
-</div>
-
-<summary><b>📊 &nbsp;Stats and top languages</b></summary>
-<br/>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ujjwalv01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ujjwalv01&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=ujjwalv01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" height="170"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalv01&layout=compact&theme=tokyonight&hide_border=true"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalv01&layout=compact&theme=default&hide_border=true"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalv01&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170"/>
-</picture>
-
-</div>
-
-
-<summary><b>Watch a snake eat my commits</b></summary>
-<br/>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ujjwalv01/ujjwalv01/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ujjwalv01/ujjwalv01/output/github-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/ujjwalv01/ujjwalv01/output/github-snake-dark.svg" width="100%" alt="Snake animation"/>
-</picture>
-</div>
-
-
-<br/>
-
-## Your move
-
-> This part of the README talks back. Each button opens a pre-filled issue — I reply to every one.
-
-<div align="center">
-
-<a href="https://github.com/ujjwalv01/ujjwalv01/issues/new?title=%F0%9F%8E%AF%20Solve%20this%2C%20Ujjwal&body=**Problem%20link%3A**%20%0A%0A**Why%20this%20one%3F**%20%0A%0A_I%27ll%20reply%20with%20my%20solution%20and%20approach._"><img src="https://img.shields.io/badge/🎯%20Challenge%20me-Drop%20a%20CF%20problem-1f6feb?style=for-the-badge" alt="Challenge me"/></a>
-<a href="https://github.com/ujjwalv01/ujjwalv01/issues/new?title=%F0%9F%91%8B%20Hi%20Ujjwal&body=**Who%20I%20am%3A**%20%0A%0A**How%20I%20found%20you%3A**%20%0A"><img src="https://img.shields.io/badge/👋%20Say%20hi-Sign%20the%20guestbook-238636?style=for-the-badge" alt="Say hi"/></a>
-<a href="https://github.com/ujjwalv01/ujjwalv01/issues/new?title=%F0%9F%94%A5%20Roast%20my%20project&body=**Which%20project%3A**%20%0A%0A**What%20broke%20or%20what%20you%27d%20change%3A**%20%0A"><img src="https://img.shields.io/badge/🔥%20Roast%20a%20project-Break%20it%2C%20tell%20me-DA3633?style=for-the-badge" alt="Roast a project"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ujjwalv01&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt=""/>
-
-</div>
+[More projects](https://devujjwal.tech/projects) · [Codeforces](https://codeforces.com/profile/ujjwxl.exe)

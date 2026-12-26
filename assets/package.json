@@ -1,0 +1,16 @@
+{
+  "name": "after-hours-in-the-loop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render the ASCII dumbbell with stdlib plane rotations.",
+  "scripts": {
+    "build": "node spin.cjs",
+    "test": "node check.cjs"
+  },
+  "dependencies": {
+    "@stdlib/blas-base-drot": "0.1.1",
+    "@stdlib/blas-base-drotg": "0.2.3",
+    "@stdlib/constants-float64-pi": "0.2.3",
+    "@stdlib/math-base-special-sincos": "0.3.1"
+  }
+}
