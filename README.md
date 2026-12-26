@@ -50,7 +50,7 @@ I [added variance along selected axes to stdlib](https://github.com/stdlib-js/st
 **[IntervYou](https://intervyou-ai.vercel.app/)** · Practice out loud and get a follow-up based on your answer. [Retry logic](https://github.com/ujjwalv01/IntervYou/blob/ccc2b65be96497875f08b4e0246cb895159567ce/server/routes/sessions.js#L110-L159)  
 `Next.js` `WebRTC` `Express` `PostgreSQL`
 
-**[RepWise](https://trainwithrepwise.vercel.app/)** · Plan a workout or log “rajma chawal and curd” in one line. [Source](https://github.com/ujjwalv01/repwise)  
+**[RepWise](https://trainwithrepwise.vercel.app/)** · Plan a workout or log “a peanut butter sandwich” in one line. [Source](https://github.com/ujjwalv01/repwise)  
 `TypeScript` `Prisma` `Groq` `PostgreSQL`
 
 **[stdlib](https://github.com/stdlib-js/stdlib/pull/14177)** · My C routine skips `NaN` when computing the mean. [Poisson accuracy tests](https://github.com/stdlib-js/stdlib/pull/15468)  
