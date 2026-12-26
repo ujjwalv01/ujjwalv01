@@ -4,10 +4,6 @@
 
 **After Hours in the Loop** · CSE at PSIT ’28
 
-<!-- scene:start -->
-<p><img src="./assets/view-auto-on.svg" height="28" alt="Auto (selected)"> <a href="./assets/light.md" title="Show the light artwork"><img src="./assets/view-light.svg" height="28" alt="Light"></a> <a href="./assets/dark.md" title="Show the dark artwork"><img src="./assets/view-dark.svg" height="28" alt="Dark"></a></p>
-<!-- scene:end -->
-
 I write C and JavaScript for stdlib ([110+ merged PRs](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged)). I built IntervYou to practice interviews out loud and RepWise to plan my workouts.
 
 <p><a href="https://devujjwal.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio.svg"><img src="./assets/portfolio-light.svg" height="32" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/ujjwal-verma-cse/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin.svg"><img src="./assets/linkedin-light.svg" height="32" alt="LinkedIn"></picture></a> <a href="https://x.com/Ujjwal_v01"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/x.svg"><img src="./assets/x-light.svg" height="32" alt="X"></picture></a> <a href="mailto:ujjwalverma010305@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email.svg"><img src="./assets/email-light.svg" height="32" alt="Email"></picture></a></p>
