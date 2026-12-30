@@ -1,16 +1,39 @@
-# <img align="right" width="104" src="https://komarev.com/ghpvc/?username=ujjwalv01&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views"> Ujjwal Verma
+<img align="right" width="104" src="https://komarev.com/ghpvc/?username=ujjwalv01&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views">
 
-<a href="https://ujjwalv01.github.io/ujjwalv01/" title="How the ASCII dumbbell turns"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still.svg"><img align="right" src="./assets/dumbbell.svg" width="35%" alt="Rotating ASCII dumbbell. Click for the maths and generator."></picture></a>
+**Hey, thanks for stopping by.**
 
-**After Hours in the Loop** · CSE at PSIT ’28
+<a href="https://ujjwalv01.github.io/ujjwalv01/" title="How stdlib-js spins the ASCII dumbbell">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still.svg">
+    <img align="right" src="./assets/dumbbell.svg" width="31%" alt="Spinning ASCII dumbbell. Open the interactive rotation demo.">
+  </picture>
+</a>
 
-I write C and JavaScript for stdlib ([110+ merged PRs](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged)). I built IntervYou to practice interviews out loud and RepWise to plan my workouts.
+I’m **Ujjwal Verma**, a computer science student at PSIT (’28). Outside of classes, you’ll usually find me writing code or lifting weights.
 
-<p><a href="https://devujjwal.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio.svg"><img src="./assets/portfolio-light.svg" height="32" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/ujjwal-verma-cse/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin.svg"><img src="./assets/linkedin-light.svg" height="32" alt="LinkedIn"></picture></a> <a href="https://x.com/Ujjwal_v01"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/x.svg"><img src="./assets/x-light.svg" height="32" alt="X"></picture></a> <a href="mailto:ujjwalverma010305@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email.svg"><img src="./assets/email-light.svg" height="32" alt="Email"></picture></a></p>
+A good part of my time goes into [stdlib-js](https://github.com/stdlib-js/stdlib), building and improving mathematical routines in C and JavaScript. [110+ merged PRs](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged) later, I’m still finding new things to learn.<br>
+<sub>[How I built the spinning ASCII dumbbell ↗](https://ujjwalv01.github.io/ujjwalv01/)</sub>
 
-<p><a href="https://ujjwalv01.github.io/ujjwalv01/">How stdlib-js spins the ASCII dumbbell →</a><br clear="both"></p>
+At the gym, a PR is a *personal record*. I built [RepWise](https://trainwithrepwise.vercel.app/) to plan my workouts.
 
-<a href="https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged" title="View my merged PRs in stdlib-js"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/monitor-night.webp"><img src="./assets/monitor-day.webp" width="40%" alt="My merged PRs in stdlib-js. Monitor with matrix rows 2 7 5, 9 4 1 and 6 8 3"></picture></a><a href="https://intervyou-ai.vercel.app/" title="Try a voice interview with IntervYou"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mic-night.webp"><img src="./assets/mic-day.webp" width="26%" alt="Microphone at my desk"></picture></a><a href="https://trainwithrepwise.vercel.app/" title="Plan a workout in RepWise"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gym-night.webp"><img src="./assets/gym-day.webp" width="34%" alt="Dumbbell by the window overlooking the river"></picture></a><br><a href="https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aujjwalv01+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/monitor-label.svg"><img src="./assets/monitor-label-light.svg" width="40%" alt="View my merged PRs in stdlib-js"></picture></a><a href="https://intervyou-ai.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mic-label.svg"><img src="./assets/mic-label-light.svg" width="26%" alt="Try a voice interview with IntervYou"></picture></a><a href="https://trainwithrepwise.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gym-label.svg"><img src="./assets/gym-label-light.svg" width="34%" alt="Plan a workout in RepWise"></picture></a>
+Solving a problem and talking it through are different skills. I made [IntervYou](https://intervyou-ai.vercel.app/) to practice the second.
+
+My latest project, [releaseproof](https://www.npmjs.com/package/releaseproof), checks whether the npm package you install matches its source code.
+
+If you’re building something you’d like me to try, [write back](mailto:ujjwalverma010305@gmail.com).
+
+~ *Ujjwal*<br>
+<sub>[Portfolio](https://devujjwal.tech/) · [LinkedIn](https://www.linkedin.com/in/ujjwal-verma-cse/) · [X](https://x.com/Ujjwal_v01) · [Codeforces](https://codeforces.com/profile/ujjwxl.exe)</sub>
+
+<a name="which-set-of-reps-is-steadier"></a>
+<details>
+<summary><em>P.S. Which is steadier, 2·7·5 or 6·8·3 reps?</em></summary>
+
+**It’s a tie.** Sort each workout’s rep counts and you get `2, 5, 7` and `3, 6, 8`. Each count went up by one, so the average changed but the variance stayed the same.
+
+Put each workout in a row and you can compare them with [one call to stdlib-js](https://github.com/stdlib-js/stdlib/pull/17462).
+
+</details>
 
 <details>
 <summary><strong>Tech stack</strong> · Languages, libraries and tools</summary>
@@ -29,31 +52,3 @@ I write C and JavaScript for stdlib ([110+ merged PRs](https://github.com/stdlib
 </table>
 
 </details>
-
-### Which set of reps is steadier?
-
-Read the top and bottom rows on the monitor as two workouts, each with three sets. Which has less variance?
-
-**A** &nbsp; `2 · 7 · 5` &nbsp;&nbsp;&nbsp; **B** &nbsp; `6 · 8 · 3`
-
-<details>
-<summary><strong>Check your answer</strong></summary>
-
-**It’s a tie.** Sort the rows and you get `2, 5, 7` and `3, 6, 8`. Every value went up by one. The average changed, but the spread stayed the same.
-
-I [added variance along selected axes to stdlib](https://github.com/stdlib-js/stdlib/pull/17462) so you can get the variance of every row in one call.
-
-</details>
-
-### Projects
-
-**[IntervYou](https://intervyou-ai.vercel.app/)** · Practice out loud and get a follow-up based on your answer. [Retry logic](https://github.com/ujjwalv01/IntervYou/blob/ccc2b65be96497875f08b4e0246cb895159567ce/server/routes/sessions.js#L110-L159)  
-`Next.js` `WebRTC` `Express` `PostgreSQL`
-
-**[RepWise](https://trainwithrepwise.vercel.app/)** · Plan a workout or log “a peanut butter sandwich” in one line. [Source](https://github.com/ujjwalv01/repwise)  
-`TypeScript` `Prisma` `Groq` `PostgreSQL`
-
-**[stdlib](https://github.com/stdlib-js/stdlib/pull/14177)** · My C routine skips `NaN` when computing the mean. [Poisson accuracy tests](https://github.com/stdlib-js/stdlib/pull/15468)  
-`C` `JavaScript`
-
-[More projects](https://devujjwal.tech/projects) · [Codeforces](https://codeforces.com/profile/ujjwxl.exe)
